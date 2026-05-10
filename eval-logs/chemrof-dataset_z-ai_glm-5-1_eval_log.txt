@@ -1,0 +1,27 @@
+=== Eval Log: chemrof-dataset_z-ai_glm-5-1_eval.jsonl ===
+
+Total records (N):                  110
+Skipped (null LLM output):          0
+
+--- Validity ---
+  Parsing error  (RDF-ER):          1
+  Spec error     (Spec-ER):          0
+  Vocab error    (Vocab-ER):         0
+  Fully valid    (Vocab-VR):         109
+  N_valid:                           109
+
+--- Structural ---
+  Status=failure:                    0
+
+--- Semantic ---
+  Status=success (N_semantic_valid): 109
+  Status=failure (gen failed):       0
+  Not run (null):                    1
+  Equivalent focus nodes:            87
+
+--- LLM Judge ---
+  equivalent:                        0
+  not_equivalent:                    0
+  api_error / error:                 0
+  null (not run):                    110
+  N_judge_valid:                     0

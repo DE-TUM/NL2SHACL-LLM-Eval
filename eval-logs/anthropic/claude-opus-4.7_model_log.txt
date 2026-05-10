@@ -1,0 +1,28 @@
+=== Model Log: anthropic/claude-opus-4.7 ===
+Subsets included: chemrof-dataset, dbpedia-dataset, dcat-dataset, epo-dataset, invoice, snik-dataset
+
+Total records (N):                  234
+Skipped (null LLM output):          0
+
+--- Validity ---
+  Parsing error  (RDF-ER):          31
+  Spec error     (Spec-ER):          0
+  Vocab error    (Vocab-ER):         13
+  Fully valid    (Vocab-VR):         190
+  N_valid:                           190
+
+--- Structural ---
+  Status=failure:                    0
+
+--- Semantic ---
+  Status=success (N_semantic_valid): 172
+  Status=failure (gen failed):       18
+  Not run (null):                    44
+  Equivalent focus nodes:            170
+
+--- LLM Judge ---
+  equivalent:                        0
+  not_equivalent:                    0
+  api_error / error:                 0
+  null (not run):                    234
+  N_judge_valid:                     0

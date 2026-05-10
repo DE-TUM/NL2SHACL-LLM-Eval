@@ -1,0 +1,27 @@
+=== Eval Log: invoice_dataset_anthropic_claude-opus-4-7_eval.jsonl ===
+
+Total records (N):                  77
+Skipped (null LLM output):          0
+
+--- Validity ---
+  Parsing error  (RDF-ER):          1  / N=77
+  Spec error     (Spec-ER):          0  / N_rdf=76
+  Vocab error    (Vocab-ER):         13  / N_spec=76
+  Fully valid    (Vocab-VR):         63  / N_spec=76
+  N_valid:                           63
+
+--- Structural ---
+  Status=failure:                    0
+
+--- Semantic ---
+  Status=success (N_semantic_valid): 49
+  Status=failure (gen failed):       14
+  Not run (null):                    14
+  Equivalent focus nodes:            49
+
+--- LLM Judge ---
+  equivalent:                        0
+  not_equivalent:                    0
+  api_error / error:                 0
+  null (not run):                    77
+  N_judge_valid:                     0

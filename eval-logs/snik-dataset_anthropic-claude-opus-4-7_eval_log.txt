@@ -1,0 +1,27 @@
+=== Eval Log: snik-dataset_anthropic-claude-opus-4-7_eval.jsonl ===
+
+Total records (N):                  7
+Skipped (null LLM output):          0
+
+--- Validity ---
+  Parsing error  (RDF-ER):          1  / N=7
+  Spec error     (Spec-ER):          0  / N_rdf=6
+  Vocab error    (Vocab-ER):         0  / N_spec=6
+  Fully valid    (Vocab-VR):         6  / N_spec=6
+  N_valid:                           6
+
+--- Structural ---
+  Status=failure:                    0
+
+--- Semantic ---
+  Status=success (N_semantic_valid): 2
+  Status=failure (gen failed):       4
+  Not run (null):                    1
+  Equivalent focus nodes:            2
+
+--- LLM Judge ---
+  equivalent:                        0
+  not_equivalent:                    0
+  api_error / error:                 0
+  null (not run):                    7
+  N_judge_valid:                     0

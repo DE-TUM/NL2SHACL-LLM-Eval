@@ -1,0 +1,27 @@
+=== Eval Log: epo-dataset_qwen-qwen3-5-397b-a17b_eval.jsonl ===
+
+Total records (N):                  49
+Skipped (null LLM output):          0
+
+--- Validity ---
+  Parsing error  (RDF-ER):          1  / N=49
+  Spec error     (Spec-ER):          0  / N_rdf=48
+  Vocab error    (Vocab-ER):         0  / N_spec=48
+  Fully valid    (Vocab-VR):         48  / N_spec=48
+  N_valid:                           48
+
+--- Structural ---
+  Status=failure:                    0
+
+--- Semantic ---
+  Status=success (N_semantic_valid): 48
+  Status=failure (gen failed):       0
+  Not run (null):                    1
+  Equivalent focus nodes:            48
+
+--- LLM Judge ---
+  equivalent:                        0
+  not_equivalent:                    0
+  api_error / error:                 0
+  null (not run):                    49
+  N_judge_valid:                     0

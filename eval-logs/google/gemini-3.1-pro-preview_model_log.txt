@@ -1,0 +1,28 @@
+=== Model Log: google/gemini-3.1-pro-preview ===
+Subsets included: chemrof-dataset, dbpedia-dataset, dcat-dataset, epo-dataset, invoice-dataset, snik-dataset
+
+Total records (N):                  234
+Skipped (null LLM output):          0
+
+--- Validity ---
+  Parsing error  (RDF-ER):          1
+  Spec error     (Spec-ER):          0
+  Vocab error    (Vocab-ER):         0
+  Fully valid    (Vocab-VR):         233
+  N_valid:                           233
+
+--- Structural ---
+  Status=failure:                    0
+
+--- Semantic ---
+  Status=success (N_semantic_valid): 201
+  Status=failure (gen failed):       32
+  Not run (null):                    1
+  Equivalent focus nodes:            201
+
+--- LLM Judge ---
+  equivalent:                        0
+  not_equivalent:                    0
+  api_error / error:                 0
+  null (not run):                    234
+  N_judge_valid:                     0

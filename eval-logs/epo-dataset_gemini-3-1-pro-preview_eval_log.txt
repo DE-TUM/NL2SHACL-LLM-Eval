@@ -1,0 +1,27 @@
+=== Eval Log: epo-dataset_gemini-3-1-pro-preview_eval.jsonl ===
+
+Total records (N):                  49
+Skipped (null LLM output):          0
+
+--- Validity ---
+  Parsing error  (RDF-ER):          0  / N=49
+  Spec error     (Spec-ER):          0  / N_rdf=49
+  Vocab error    (Vocab-ER):         0  / N_spec=49
+  Fully valid    (Vocab-VR):         49  / N_spec=49
+  N_valid:                           49
+
+--- Structural ---
+  Status=failure:                    0
+
+--- Semantic ---
+  Status=success (N_semantic_valid): 49
+  Status=failure (gen failed):       0
+  Not run (null):                    0
+  Equivalent focus nodes:            49
+
+--- LLM Judge ---
+  equivalent:                        0
+  not_equivalent:                    0
+  api_error / error:                 0
+  null (not run):                    49
+  N_judge_valid:                     0
